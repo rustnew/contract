@@ -1,0 +1,12 @@
+[package]
+name = "contract"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+midnight-core = { git = "https://github.com/midnight-project/midnight-core" }
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "2.0.16"
+
+[lib]
+crate-type = ["cdylib"]
